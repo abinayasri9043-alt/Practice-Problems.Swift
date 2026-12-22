@@ -1,0 +1,57 @@
+1. Find second largest number
+
+let numbers = [10, 30, 20, 50, 40]
+let sortedNumbers = Array(Set(numbers)).sorted()
+
+if sortedNumbers.count >= 2 {
+    print("Second largest:", sortedNumbers[sortedNumbers.count - 2])
+}
+
+2.Factorial of a number
+let number=5
+var factorial = 1
+
+for i in 1...number {
+    factorial *= i
+}
+
+print("Factorial:", factorial)
+
+3.Swap two number
+
+var a = 10
+var b = 20
+
+let temp = a
+a = b
+b = temp
+
+print("a:", a)
+print("b:", b)
+
+4.Find the Square Using a Function
+
+func findSquare(number: Int) -> Int {
+    return number * number
+}
+let result = findSquare(number: 8)
+print("Square:", result)
+
+5.Check Armstrong number
+
+let number = 153
+var temp = number
+var sum = 0
+
+while temp > 0 {
+    let digit = temp % 10
+    sum += digit * digit * digit
+    temp = temp / 10
+}
+
+if sum == number {
+    print("Armstrong Number")
+} else {
+    print("Not an Armstrong Number")
+}
+
